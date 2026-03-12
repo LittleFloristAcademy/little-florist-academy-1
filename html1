@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little Florist Academy</title>
+  <meta name="description" content="Little Florist Academy offers hands-on floral design classes for kids, including after-school programs, birthday parties, and workshops." />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #2f3542;
+      background: linear-gradient(to bottom, #fff2f8 0%, #ffffff 45%, #f4fff4 100%);
+    }
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .hero { padding: 70px 0 40px; }
+    .badge {
+      display: inline-block;
+      background: #ffffff;
+      color: #d63384;
+      border: 1px solid #f6c4da;
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+    h1 {
+      font-size: 54px;
+      line-height: 1.05;
+      margin: 18px 0 10px;
+      color: #222;
+    }
+    .tagline {
+      font-size: 24px;
+      font-weight: 700;
+      color: #2b9348;
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 20px;
+      line-height: 1.7;
+      max-width: 850px;
+    }
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 16px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn-primary {
+      background: #ef5da8;
+      color: #fff;
+      box-shadow: 0 12px 26px rgba(239, 93, 168, 0.22);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: #2b9348;
+      border: 1px solid #b7e4c7;
+    }
+    .hero-card {
+      margin-top: 36px;
+      background: #fff;
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.07);
+    }
+    .hero-card-inner {
+      background: linear-gradient(135deg, #e8f7ff, #fff0f7, #f1ffe8);
+      border-radius: 24px;
+      padding: 34px;
+      text-align: center;
+    }
+    .hero-card h2 {
+      font-size: 34px;
+      margin: 12px 0;
+    }
+    .section { padding: 28px 0 56px; }
+    .section h2 {
+      font-size: 38px;
+      margin: 0 0 18px;
+      color: #222;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+    }
+    .card h3 {
+      font-size: 24px;
+      margin: 0 0 10px;
+      color: #222;
+    }
+    .card p, .section p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin: 0;
+    }
+    .contact-box {
+      background: #fff;
+      border-radius: 28px;
+      padding: 30px;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.06);
+    }
+    .contact-list {
+      margin-top: 18px;
+      font-size: 18px;
+      line-height: 1.9;
+    }
+    a { color: #d63384; }
+    footer {
+      border-top: 1px solid #f6d9e8;
+      background: rgba(255,255,255,0.9);
+      padding: 22px 0;
+      font-size: 14px;
+      color: #5c6270;
+    }
+    .footer-row {
+      display: flex;
+      gap: 12px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    @media (max-width: 768px) {
+      h1 { font-size: 40px; }
+      .tagline { font-size: 20px; }
+      .lead { font-size: 18px; }
+      .section h2, .hero-card h2 { font-size: 30px; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="container">
+      <div class="badge">🌸 Floral design classes for kids</div>
+      <h1>Little Florist Academy</h1>
+      <div class="tagline">Where Kids Learn the Art of Flowers</div>
+      <p class="lead">
+        A joyful, hands-on flower arranging program for after-school classes, birthday parties, workshops, and private events. Children learn creativity, design, and confidence while making beautiful floral pieces to take home.
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="tel:8185773875">Call Molly: 818-577-3875</a>
+        <a class="btn btn-secondary" href="mailto:LittleFloristAcademy@yahoo.com">Email to Book</a>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-inner">
+          <div style="font-size:56px;">🌷🌼🌸</div>
+          <h2>Creative floral fun for every child</h2>
+          <p>
+            Led by Molly Houshanian, Owner / Instructor, Little Florist Academy brings color, joy, and creativity to children through age-appropriate floral design activities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Our Programs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🎒 After-School Programs</h3>
+          <p>Perfect for elementary schools, enrichment programs, and campus clubs.</p>
+        </div>
+        <div class="card">
+          <h3>🎉 Birthday Parties</h3>
+          <p>Fun floral activities with take-home creations kids love.</p>
+        </div>
+        <div class="card">
+          <h3>🌼 Workshops</h3>
+          <p>Seasonal events, family workshops, and custom floral experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-box">
+        <h2>Book Little Florist Academy</h2>
+        <p>Ready to bring a colorful floral experience to your school, party, or event?</p>
+        <div class="contact-list">
+          <div><strong>Molly Houshanian</strong></div>
+          <div>Owner / Instructor</div>
+          <div>Phone: <a href="tel:8185773875">818-577-3875</a></div>
+          <div>Email: <a href="mailto:LittleFloristAcademy@yahoo.com">LittleFloristAcademy@yahoo.com</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-row">
+      <div><strong>Little Florist Academy</strong> · Female Owned & Operated</div>
+      <div>Molly Houshanian · 818-577-3875 · LittleFloristAcademy@yahoo.com</div>
+    </div>
+  </footer>
+</body>
+</html>
